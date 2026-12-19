@@ -1,0 +1,26 @@
+RESUMEN DE BENCHMARKS Y VALIDACIÓN (2022-01-01 a 2023-12-31)
+================================================================
+Pares equiponderados (6): V-MA, KO-PEP, JPM-BAC, EWA-EWC, XLE-USO, MSFT-AMZN
+Umbral de entrada: |z| > 2.0 | Cierre: cruce por 0
+Benchmark aleatorio: 1.000 desplazamientos circulares (np.roll) sobre B1
+
+--- Coste = 5 pb por pata ---
+     Estrategia  Retorno anual (%)  Volatilidad (%)  Sharpe  Máx. drawdown (%) N.º operaciones   Beta Percentil aleatoria
+ Buy & hold SPY              1.605           19.523   0.082             24.496               —  1.000                   —
+B1 OLS estático             -2.527            4.069  -0.621              6.353               8 -0.045               66.7%
+   B2 OLS móvil             -1.222            3.454  -0.354              5.709              17 -0.016                   —
+
+--- Coste = 10 pb por pata ---
+     Estrategia  Retorno anual (%)  Volatilidad (%)  Sharpe  Máx. drawdown (%) N.º operaciones   Beta Percentil aleatoria
+ Buy & hold SPY              1.605           19.523   0.082             24.496               —  1.000                   —
+B1 OLS estático             -2.561            4.070  -0.629              6.415               8 -0.045               67.0%
+   B2 OLS móvil             -1.343            3.455  -0.389              5.772              17 -0.016                   —
+
+--- Coste = 20 pb por pata ---
+     Estrategia  Retorno anual (%)  Volatilidad (%)  Sharpe  Máx. drawdown (%) N.º operaciones   Beta Percentil aleatoria
+ Buy & hold SPY              1.605           19.523   0.082             24.496               —  1.000                   —
+B1 OLS estático             -2.628            4.072  -0.645              6.540               8 -0.045               67.2%
+   B2 OLS móvil             -1.587            3.458  -0.459              5.897              17 -0.016                   —
+
+Figuras generadas en reports/figures/ (.pdf vectorial y .png 300 ppp):
+  precios_pares, seleccion_pares, dispersion_par, hedge_ratio, zscore_operaciones, capital_drawdown, sharpe_aleatorio, sensibilidad_costes

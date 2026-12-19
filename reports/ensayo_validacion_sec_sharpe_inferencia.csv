@@ -1,0 +1,17 @@
+universe,comparison,sharpe,lo_se,ci_low,ci_high,share_boot_le_0
+six pairs,B1,-0.62911,0.709499,,,
+six pairs,B2,-0.388875,0.709327,,,
+six pairs,P1,-0.625254,0.709496,,,
+six pairs,P2,-0.803347,0.709675,,,
+six pairs,P2-e,-0.526372,0.709416,,,
+six pairs,P1 - B1,0.00385559,,-0.798731,0.758803,0.5074
+six pairs,P2 - B1,-0.174237,,-0.971949,0.677696,0.6802
+six pairs,P2 - P1,-0.178093,,-0.917809,0.432983,0.6833
+cointegrated pairs,B1,0.942869,0.709846,,,
+cointegrated pairs,B2,0.901782,0.709793,,,
+cointegrated pairs,P1,0.774478,0.709643,,,
+cointegrated pairs,P2,0.339093,0.709302,,,
+cointegrated pairs,P2-e,0.466653,0.709374,,,
+cointegrated pairs,P1 - B1,-0.168391,,-1.62758,1.02322,0.6014
+cointegrated pairs,P2 - B1,-0.603776,,-2.60207,0.810331,0.767
+cointegrated pairs,P2 - P1,-0.435385,,-1.31667,0.282807,0.8744

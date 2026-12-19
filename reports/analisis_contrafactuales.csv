@@ -1,0 +1,69 @@
+rule,model,universe,sample,sharpe,ann_return_pct,max_drawdown_pct,n_trades
+base,B1,6 pares,train,1.49086,4.21367,4.09353,24
+base,B1,6 pares,validation,-0.62911,-2.56054,6.41519,8
+base,B1,cointegrados,train,1.00453,2.66616,3.84795,8
+base,B1,cointegrados,validation,0.942869,1.77128,1.22547,2
+base,B2,6 pares,train,0.349621,0.975829,7.23306,51
+base,B2,6 pares,validation,-0.388875,-1.3434,5.7715,17
+base,B2,cointegrados,train,1.02568,3.24073,3.31441,20
+base,B2,cointegrados,validation,0.901782,1.97246,1.47436,5
+base,P1,6 pares,train,-0.07181,-0.186485,6.43711,30
+base,P1,6 pares,validation,-0.625254,-2.13332,6.50624,15
+base,P1,cointegrados,train,0.294066,0.727675,4.01439,11
+base,P1,cointegrados,validation,0.774478,1.6731,1.31054,5
+base,P2,6 pares,train,0.373818,0.724429,3.03718,39
+base,P2,6 pares,validation,-0.803347,-2.71846,6.14061,13
+base,P2,cointegrados,train,0.901246,2.20134,3.35726,18
+base,P2,cointegrados,validation,0.339093,0.65255,2.16218,3
+base,P2-v,6 pares,train,-0.172726,-0.3074,3.48483,1251
+base,P2-v,6 pares,validation,-0.807086,-2.33819,6.26144,932
+base,P2-v,cointegrados,train,0.328385,0.595272,2.4182,347
+base,P2-v,cointegrados,validation,0.681054,1.31286,1.28762,86
+tiempo,B1,6 pares,train,1.33758,3.68661,4.09353,24
+tiempo,B1,6 pares,validation,-1.15618,-2.6742,5.15032,8
+tiempo,B1,cointegrados,train,0.654079,1.51969,3.84795,8
+tiempo,B1,cointegrados,validation,0.347352,0.585881,1.22547,2
+tiempo,B2,6 pares,train,0.208777,0.566988,7.23306,51
+tiempo,B2,6 pares,validation,-0.673399,-2.20266,4.92132,16
+tiempo,B2,cointegrados,train,0.886181,2.61711,3.31441,20
+tiempo,B2,cointegrados,validation,0.5817,1.23219,2.08263,5
+tiempo,P1,6 pares,train,-0.192863,-0.487171,6.20621,30
+tiempo,P1,6 pares,validation,-0.641137,-1.80097,5.10638,14
+tiempo,P1,cointegrados,train,0.12749,0.28843,4.01439,11
+tiempo,P1,cointegrados,validation,0.629869,1.33622,1.31054,5
+tiempo,P2,6 pares,train,0.354847,0.64531,3.03718,39
+tiempo,P2,6 pares,validation,-0.9349,-2.41568,5.1411,12
+tiempo,P2,cointegrados,train,0.827147,1.75773,3.35726,18
+tiempo,P2,cointegrados,validation,0.339093,0.65255,2.16218,3
+stop,B1,6 pares,train,1.44157,3.20811,3.19601,24
+stop,B1,6 pares,validation,-0.863359,-1.94086,4.37905,8
+stop,B1,cointegrados,train,1.00453,2.66616,3.84795,8
+stop,B1,cointegrados,validation,0.942869,1.77128,1.22547,2
+stop,B2,6 pares,train,0.752647,1.44138,2.16224,51
+stop,B2,6 pares,validation,-0.541782,-1.58036,5.82565,16
+stop,B2,cointegrados,train,1.00868,3.02377,3.31441,20
+stop,B2,cointegrados,validation,0.901782,1.97246,1.47436,5
+stop,P1,6 pares,train,-0.280196,-0.632488,6.07982,30
+stop,P1,6 pares,validation,-0.491514,-1.61247,5.77391,14
+stop,P1,cointegrados,train,0.107528,0.191423,2.63378,11
+stop,P1,cointegrados,validation,0.878791,1.56047,1.31054,4
+stop,P2,6 pares,train,0.373818,0.724429,3.03718,39
+stop,P2,6 pares,validation,-0.619391,-2.01093,5.12454,13
+stop,P2,cointegrados,train,0.901246,2.20134,3.35726,18
+stop,P2,cointegrados,validation,0.339093,0.65255,2.16218,3
+tiempo+stop,B1,6 pares,train,1.25598,2.68105,3.19601,24
+tiempo+stop,B1,6 pares,validation,-0.847452,-1.66644,4.1187,8
+tiempo+stop,B1,cointegrados,train,0.654079,1.51969,3.84795,8
+tiempo+stop,B1,cointegrados,validation,0.347352,0.585881,1.22547,2
+tiempo+stop,B2,6 pares,train,0.640364,1.19209,2.07807,51
+tiempo+stop,B2,6 pares,validation,-0.868423,-2.35478,4.92132,15
+tiempo+stop,B2,cointegrados,train,0.908917,2.63494,3.31441,20
+tiempo+stop,B2,cointegrados,validation,0.5817,1.23219,2.08263,5
+tiempo+stop,P1,6 pares,train,-0.381087,-0.83302,7.40287,30
+tiempo+stop,P1,6 pares,validation,-0.502237,-1.37552,4.54457,13
+tiempo+stop,P1,cointegrados,train,0.0326193,0.0526394,3.19047,11
+tiempo+stop,P1,cointegrados,validation,0.70805,1.22359,1.31054,4
+tiempo+stop,P2,6 pares,train,0.354847,0.64531,3.03718,39
+tiempo+stop,P2,6 pares,validation,-0.713075,-1.77711,4.29616,12
+tiempo+stop,P2,cointegrados,train,0.827147,1.75773,3.35726,18
+tiempo+stop,P2,cointegrados,validation,0.339093,0.65255,2.16218,3

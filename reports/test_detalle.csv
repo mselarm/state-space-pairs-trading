@@ -1,0 +1,115 @@
+key,value,description
+MSFT-AMZN_g_min,0.7223335292702395,mínimo de g_t de P2 en test
+MSFT-AMZN_g_max,3.9533219761985365,máximo de g_t de P2 en test
+MSFT-AMZN_g_mean,1.1171400009682768,media de g_t de P2 en test
+MSFT-AMZN_s1_mean,-0.07382771736572298,media de la señal de P1 en test
+MSFT-AMZN_s1_max_abs,2.2609290960348503,máximo de |señal de P1| en test
+MSFT-AMZN_s2_max_abs,1.748983271205705,máximo de |señal de P2| en test
+MSFT-AMZN_P1_entry1_date,2025-02-04,entrada de P1 en test
+MSFT-AMZN_P1_entry1_side,1.0,"lado de la entrada de P1 (+1 largo, -1 corto)"
+MSFT-AMZN_P1_entry1_s1,-2.068666076661155,señal de P1 ese día
+MSFT-AMZN_P1_entry1_g,1.9862247953155865,g_t de P2 ese día
+MSFT-AMZN_P1_entry1_s2,-1.0415065210846237,señal de P2 ese día
+MSFT-AMZN_P1_entry2_date,2025-08-04,entrada de P1 en test
+MSFT-AMZN_P1_entry2_side,-1.0,"lado de la entrada de P1 (+1 largo, -1 corto)"
+MSFT-AMZN_P1_entry2_s1,2.2609290960348503,señal de P1 ese día
+MSFT-AMZN_P1_entry2_g,2.4972977885603904,g_t de P2 ese día
+MSFT-AMZN_P1_entry2_s2,0.9053502174997725,señal de P2 ese día
+KO-PEP_g_min,0.6439095971595726,mínimo de g_t de P2 en test
+KO-PEP_g_max,2.0197612922894423,máximo de g_t de P2 en test
+KO-PEP_g_mean,1.175035674007752,media de g_t de P2 en test
+KO-PEP_s1_mean,1.0983970797752896,media de la señal de P1 en test
+KO-PEP_s1_max_abs,5.432412689332926,máximo de |señal de P1| en test
+KO-PEP_s2_max_abs,3.842461759361675,máximo de |señal de P2| en test
+KO-PEP_P1_entry1_date,2024-08-07,entrada de P1 en test
+KO-PEP_P1_entry1_side,-1.0,"lado de la entrada de P1 (+1 largo, -1 corto)"
+KO-PEP_P1_entry1_s1,2.0068390253788833,señal de P1 ese día
+KO-PEP_P1_entry1_g,0.9090419876496264,g_t de P2 ese día
+KO-PEP_P1_entry1_s2,2.2076417290335137,señal de P2 ese día
+KO-PEP_P1_entry2_date,2025-02-04,entrada de P1 en test
+KO-PEP_P1_entry2_side,-1.0,"lado de la entrada de P1 (+1 largo, -1 corto)"
+KO-PEP_P1_entry2_s1,2.18020300747817,señal de P1 ese día
+KO-PEP_P1_entry2_g,0.8837670987551731,g_t de P2 ese día
+KO-PEP_P1_entry2_s2,2.46694294294174,señal de P2 ese día
+KO-PEP_P1_entry3_date,2025-10-10,entrada de P1 en test
+KO-PEP_P1_entry3_side,1.0,"lado de la entrada de P1 (+1 largo, -1 corto)"
+KO-PEP_P1_entry3_s1,-2.03316084168222,señal de P1 ese día
+KO-PEP_P1_entry3_g,1.4542663496499308,g_t de P2 ese día
+KO-PEP_P1_entry3_s2,-1.3980663460800284,señal de P2 ese día
+JPM-BAC_g_min,0.8555514876765605,mínimo de g_t de P2 en test
+JPM-BAC_g_max,4.053851979518522,máximo de g_t de P2 en test
+JPM-BAC_g_mean,1.467042255804005,media de g_t de P2 en test
+JPM-BAC_s1_mean,0.6490303195654306,media de la señal de P1 en test
+JPM-BAC_s1_max_abs,5.074604595708604,máximo de |señal de P1| en test
+JPM-BAC_s2_max_abs,2.880107387631083,máximo de |señal de P2| en test
+JPM-BAC_P1_entry1_date,2024-01-02,entrada de P1 en test
+JPM-BAC_P1_entry1_side,-1.0,"lado de la entrada de P1 (+1 largo, -1 corto)"
+JPM-BAC_P1_entry1_s1,1.4814694360615754,señal de P1 ese día
+JPM-BAC_P1_entry1_g,1.2431746009995066,g_t de P2 ese día
+JPM-BAC_P1_entry1_s2,1.1916825157708988,señal de P2 ese día
+JPM-BAC_P1_entry2_date,2024-08-20,entrada de P1 en test
+JPM-BAC_P1_entry2_side,-1.0,"lado de la entrada de P1 (+1 largo, -1 corto)"
+JPM-BAC_P1_entry2_s1,2.3197721057135983,señal de P1 ese día
+JPM-BAC_P1_entry2_g,0.9425834690613073,g_t de P2 ese día
+JPM-BAC_P1_entry2_s2,2.461078707463218,señal de P2 ese día
+JPM-BAC_P1_entry3_date,2025-01-22,entrada de P1 en test
+JPM-BAC_P1_entry3_side,-1.0,"lado de la entrada de P1 (+1 largo, -1 corto)"
+JPM-BAC_P1_entry3_s1,2.220255999300594,señal de P1 ese día
+JPM-BAC_P1_entry3_g,1.9914533322638273,g_t de P2 ese día
+JPM-BAC_P1_entry3_s2,1.1148923067038035,señal de P2 ese día
+V-MA_g_min,0.7048313216140565,mínimo de g_t de P2 en test
+V-MA_g_max,2.482704464760276,máximo de g_t de P2 en test
+V-MA_g_mean,0.9479968893564907,media de g_t de P2 en test
+V-MA_s1_mean,0.19504381244674385,media de la señal de P1 en test
+V-MA_s1_max_abs,2.6034657586255854,máximo de |señal de P1| en test
+V-MA_s2_max_abs,2.8486116133244566,máximo de |señal de P2| en test
+V-MA_P1_entry1_date,2024-01-02,entrada de P1 en test
+V-MA_P1_entry1_side,-1.0,"lado de la entrada de P1 (+1 largo, -1 corto)"
+V-MA_P1_entry1_s1,0.6026927701207357,señal de P1 ese día
+V-MA_P1_entry1_g,0.7383739999206074,g_t de P2 ese día
+V-MA_P1_entry1_s2,0.8162432184577727,señal de P2 ese día
+V-MA_P1_entry2_date,2024-08-07,entrada de P1 en test
+V-MA_P1_entry2_side,1.0,"lado de la entrada de P1 (+1 largo, -1 corto)"
+V-MA_P1_entry2_s1,-2.163843391204847,señal de P1 ese día
+V-MA_P1_entry2_g,1.081780109759345,g_t de P2 ese día
+V-MA_P1_entry2_s2,-2.000261764552336,señal de P2 ese día
+V-MA_P1_entry3_date,2024-09-25,entrada de P1 en test
+V-MA_P1_entry3_side,1.0,"lado de la entrada de P1 (+1 largo, -1 corto)"
+V-MA_P1_entry3_s1,-2.2994519752163174,señal de P1 ese día
+V-MA_P1_entry3_g,2.482704464760276,g_t de P2 ese día
+V-MA_P1_entry3_s2,-0.9261883594503251,señal de P2 ese día
+V-MA_P1_entry4_date,2024-11-18,entrada de P1 en test
+V-MA_P1_entry4_side,-1.0,"lado de la entrada de P1 (+1 largo, -1 corto)"
+V-MA_P1_entry4_s1,2.2399873207023484,señal de P1 ese día
+V-MA_P1_entry4_g,1.0140518682283322,g_t de P2 ese día
+V-MA_P1_entry4_s2,2.2089474817652768,señal de P2 ese día
+V-MA_P1_entry5_date,2025-08-05,entrada de P1 en test
+V-MA_P1_entry5_side,1.0,"lado de la entrada de P1 (+1 largo, -1 corto)"
+V-MA_P1_entry5_s1,-2.1229102475016077,señal de P1 ese día
+V-MA_P1_entry5_g,1.515588599880751,g_t de P2 ese día
+V-MA_P1_entry5_s2,-1.4007166903133488,señal de P2 ese día
+EWA-EWC_g_min,0.6040215622468941,mínimo de g_t de P2 en test
+EWA-EWC_g_max,2.3904726661730016,máximo de g_t de P2 en test
+EWA-EWC_g_mean,0.8653551970598133,media de g_t de P2 en test
+EWA-EWC_s1_mean,-0.3384034717717185,media de la señal de P1 en test
+EWA-EWC_s1_max_abs,3.2209510596773736,máximo de |señal de P1| en test
+EWA-EWC_s2_max_abs,4.0416029770546436,máximo de |señal de P2| en test
+EWA-EWC_P1_entry1_date,2025-04-04,entrada de P1 en test
+EWA-EWC_P1_entry1_side,1.0,"lado de la entrada de P1 (+1 largo, -1 corto)"
+EWA-EWC_P1_entry1_s1,-3.2209510596773736,señal de P1 ese día
+EWA-EWC_P1_entry1_g,0.7969489031860997,g_t de P2 ese día
+EWA-EWC_P1_entry1_s2,-4.0416029770546436,señal de P2 ese día
+EWA-EWC_P1_entry2_date,2025-11-18,entrada de P1 en test
+EWA-EWC_P1_entry2_side,1.0,"lado de la entrada de P1 (+1 largo, -1 corto)"
+EWA-EWC_P1_entry2_s1,-2.1853633843840092,señal de P1 ese día
+EWA-EWC_P1_entry2_g,0.8830704870508198,g_t de P2 ese día
+EWA-EWC_P1_entry2_s2,-2.4747326701885846,señal de P2 ese día
+XLE-USO_g_min,0.441423979928925,mínimo de g_t de P2 en test
+XLE-USO_g_max,2.0672985616671737,máximo de g_t de P2 en test
+XLE-USO_g_mean,0.7021135389920529,media de g_t de P2 en test
+XLE-USO_s1_mean,0.3436882715524258,media de la señal de P1 en test
+XLE-USO_s1_max_abs,1.3055060292559377,máximo de |señal de P1| en test
+XLE-USO_s2_max_abs,2.5470582338017316,máximo de |señal de P2| en test
+KO-PEP_s1_mean_feb_jun_2025,3.4898706028941024,media de la señal de P1 de febrero a junio de 2025
+KO-PEP_s1_max_date,2025-05-06,día del máximo de la señal de P1 en test
+KO-PEP_s1_max,5.432412689332926,máximo de la señal de P1 en test

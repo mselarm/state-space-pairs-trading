@@ -1,0 +1,47 @@
+=== 1. HUECOS (NaNs) POR TICKER ===
+0 huecos en los 29 tickers.
+
+Archivo data/prices.csv guardado -> Dimensiones: (2766, 29)
+Fechas: 2015-01-02 a 2025-12-31
+
+=== 2. MOVIMIENTO DIARIO MAXIMO (pct_change) ===
+Ticker
+AMD      0.5229
+NVDA     0.2981
+USO      0.2532
+COP      0.2521
+LOW      0.2477
+GDX      0.2282
+CVX      0.2274
+XLE      0.2014
+HD       0.1979
+C        0.1930
+JPM      0.1801
+BAC      0.1780
+MA       0.1661
+GOOGL    0.1626
+EWA      0.1611
+WFC      0.1587
+MSFT     0.1474
+AMZN     0.1413
+V        0.1384
+SLV      0.1359
+EWC      0.1332
+IWM      0.1327
+PEP      0.1294
+DIA      0.1276
+XOM      0.1269
+QQQ      0.1200
+SPY      0.1094
+KO       0.0967
+GLD      0.0643
+
+ATENCION - Tickers con salto diario > 30%:
+  * AMD: 52.29% el 2016-04-22
+
+=== 3. PARTICION TEMPORAL (SIN LOOK-AHEAD BIAS) ===
+Train:      1763 dias (2015-01-02 -> 2021-12-31)
+Validation: 501 dias (2022-01-03 -> 2023-12-29)
+Test:       502 dias (2024-01-02 -> 2025-12-31)
+
+=== 4. GRAFICA GUARDADA EN reports/figures/log_prices_by_family.png ===

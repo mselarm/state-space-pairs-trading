@@ -1,0 +1,9 @@
+model,group,pairs,ann_return_pct,ann_vol_pct,sharpe,n_trades
+B1,cobertura no rechazada,"V-MA, KO-PEP, EWA-EWC",2.4600179,2.0146298,1.2210769,4
+B1,cobertura rechazada,"JPM-BAC, XLE-USO, MSFT-AMZN",-7.5811091,7.67512,-0.98775121,4
+B2,cobertura no rechazada,"V-MA, KO-PEP, EWA-EWC",2.9099315,2.5354325,1.1477062,10
+B2,cobertura rechazada,"JPM-BAC, XLE-USO, MSFT-AMZN",-5.5967523,6.1476531,-0.91038844,7
+P1,cobertura no rechazada,"V-MA, KO-PEP, EWA-EWC",2.0372172,1.8706468,1.0890443,9
+P1,cobertura rechazada,"JPM-BAC, XLE-USO, MSFT-AMZN",-6.3038535,6.5376648,-0.96423627,6
+P1-MV,cobertura no rechazada,"V-MA, KO-PEP, EWA-EWC",-0.11488891,0.91419989,-0.12567154,28
+P1-MV,cobertura rechazada,"JPM-BAC, XLE-USO, MSFT-AMZN",-1.1018393,3.5263401,-0.31245973,111

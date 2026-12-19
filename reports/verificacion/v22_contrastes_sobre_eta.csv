@@ -1,0 +1,4 @@
+noise,mcleod_li_on_eta,jarque_bera_on_eta,ljung_box_on_eta,mcleod_li_on_s,jarque_bera_on_s
+normal i.i.d. (H0),4.9,3.0,7.3,100.0,78.7
+"GARCH(1,1) 0.1/0.85",93.2,39.9,16.9,100.0,76.9
+t Student 5 gl,7.4,99.4,5.3,100.0,75.8

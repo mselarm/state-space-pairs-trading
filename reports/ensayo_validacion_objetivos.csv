@@ -1,0 +1,8 @@
+objective,measure,value,target,met
+O1,pairs with NMSE(P1) - NMSE(B1) <= -3 dB,4,>= 4,True
+O2,pairs with sd dgamma P1/B2 <= 0.5,6,>= 4,True
+O3,pairs where the coverage test of P2 does not reject (5 %),4,>= 4,True
+O3 (Bonferroni),"same, at 0.05/6",4,>= 4,True
+O4,"Sharpe P2 - Sharpe B1 (portfolio, 10 bps)",-0.17423734488597653,> 0,False
+O5,1 - MDD(P2)/MDD(B1),0.04280150283505513,>= 0.20,False
+O6,P2: parameters | operations + square roots per day,9 | 37,<= 10 | <= 50,True

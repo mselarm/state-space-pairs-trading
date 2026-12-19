@@ -1,0 +1,52 @@
+=== TABLA COMPLETA DE CANDIDATOS (39 PAREJAS - TRAMO TRAIN 2015-2021) ===
+   familia    y1    y2  p_valor  gamma  semivida_dias  corr_retornos
+     pagos     V    MA   0.0200 0.8169        31.9284         0.8984
+   bebidas    KO   PEP   0.0296 0.7527        41.4438         0.7431
+    bancos   JPM   BAC   0.0840 0.9643        73.3883         0.9205
+    paises   EWA   EWC   0.1449 0.9438        23.3073         0.8140
+   energia   XLE   USO   0.1517 0.3232        75.7267         0.6253
+tecnologia  MSFT  AMZN   0.1585 0.9286       119.7162         0.6480
+tecnologia   AMD  AMZN   0.1661 1.8194        89.2115         0.3564
+   indices   SPY   QQQ   0.1801 0.6592        80.2353         0.9210
+   energia   XOM   USO   0.2859 0.3162        88.0826         0.5277
+ bricolaje    HD   LOW   0.2989 0.9659        94.1287         0.8002
+   energia   XOM   XLE   0.3040 0.9510        82.3374         0.9079
+   energia   CVX   COP   0.3884 0.5581       107.0036         0.8123
+   metales   SLV   GDX   0.3993 0.5330        98.9298         0.6364
+tecnologia   AMD  MSFT   0.4106 1.9185        91.6832         0.3720
+tecnologia  MSFT GOOGL   0.4133 1.4483       136.4984         0.7324
+   metales   GLD   GDX   0.4245 0.5470        61.2492         0.7571
+   indices   QQQ   IWM   0.4524 1.6455       151.1654         0.7625
+tecnologia  NVDA   AMD   0.4940 0.8422       158.0957         0.5352
+   indices   DIA   IWM   0.4985 1.0838       150.7719         0.8608
+   indices   SPY   IWM   0.5276 1.1276       168.2153         0.8762
+   energia   CVX   USO   0.5573 0.0225       113.8838         0.5478
+   indices   QQQ   DIA   0.5761 1.5184       151.3518         0.8365
+    bancos   JPM     C   0.5788 1.4267       231.5093         0.8958
+tecnologia  NVDA GOOGL   0.6102 2.4700       153.0725         0.5263
+tecnologia   AMD GOOGL   0.6783 2.7555       139.7534         0.3300
+   metales   GLD   SLV   0.6809 0.7322       213.1648         0.7675
+tecnologia  NVDA  AMZN   0.7137 1.5989       192.7353         0.4880
+    bancos   BAC     C   0.7467 1.5434       221.1640         0.8958
+   energia   XOM   CVX   0.7476 0.4551       299.5330         0.8318
+tecnologia  NVDA  MSFT   0.7745 1.6380       243.8222         0.5953
+    bancos     C   WFC   0.7899 0.4357       192.7164         0.8210
+   energia   COP   USO   0.7993 0.1728       154.2453         0.6226
+   energia   CVX   XLE   0.8089 0.4096       208.1404         0.9106
+   energia   XOM   COP   0.8285 0.3984       304.0983         0.7828
+    bancos   JPM   WFC   0.9065 0.0131       655.4985         0.8318
+   energia   COP   XLE   0.9104 0.7555       346.3065         0.9012
+    bancos   BAC   WFC   0.9309 0.1795      1124.2819         0.8344
+tecnologia GOOGL  AMZN   0.9372 0.6016       367.9373         0.6460
+   indices   SPY   DIA   0.9797 1.0250       816.9626         0.9697
+
+Pares que pasan el filtro estricto p < 0.05: 2 -> [('V', 'MA'), ('KO', 'PEP')]
+
+=== LOS 6 PARES DEFINITIVOS ELEGIDOS ===
+   familia   y1   y2  p_valor  gamma  semivida_dias  corr_retornos
+    paises  EWA  EWC   0.1449 0.9438        23.3073         0.8140
+   bebidas   KO  PEP   0.0296 0.7527        41.4438         0.7431
+     pagos    V   MA   0.0200 0.8169        31.9284         0.8984
+    bancos  JPM  BAC   0.0840 0.9643        73.3883         0.9205
+   energia  XLE  USO   0.1517 0.3232        75.7267         0.6253
+tecnologia MSFT AMZN   0.1585 0.9286       119.7162         0.6480

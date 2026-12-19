@@ -1,0 +1,7 @@
+model,description,params,param_names,ops_per_step,sqrt_per_step,ops_with_sqrt,add,sub,mul,div,state,memory,meets_O6,note
+B1 static OLS,regresión estática,3,"mu, gamma, sigma",4,0,4,0,2,1,1,0,3,True,+1 parámetro (k) si el umbral se ajusta con datos en vez de fijarlo en 2
+B2 rolling OLS,"regresión móvil, W = 250, sumas recursivas",0,-,36,1,37,6,12,11,7,758,758,True,+1 parámetro (k) si el umbral se ajusta con datos en vez de fijarlo en 2
+P1 Kalman,"Kalman con la velocidad de B2, h constante, Q diagonal",4,"q_mu, q_gamma, h, ybar2",26,1,27,8,6,9,3,5,9,True,"4 números guardados; solo h se estima con y1 (máxima verosimilitud): q_mu y q_gamma salen de h y de la velocidad de B2, e ybar2 es la media de y2 en train. +1 parámetro (k) si el umbral se ajusta con datos en vez de fijarlo en 2"
+P1 Kalman (full Q),referencia: Kalman de máxima verosimilitud (P1-MV) con Q completa,5,"q_mu, q_gamma, rho, h, ybar2",27,1,28,9,6,9,3,5,10,True,+1 parámetro (k) si el umbral se ajusta con datos en vez de fijarlo en 2
+P2 Kalman + GARCH,"P1 + GARCH(1,1) sobre u_t = s_t - phi s_{t-1} (Sección 5.1)",9,"q_mu, q_gamma, h, ybar2, phi, omega, a, b, c",35,2,37,10,7,14,4,7,16,True,"los 4 de P1 + phi, omega, a, b, c. +1 parámetro (k) si el umbral se ajusta con datos en vez de fijarlo en 2"
+P2-e Kalman + GARCH on s (reference),"referencia: P1 + GARCH(1,1) directamente sobre s_t",8,"q_mu, q_gamma, h, ybar2, omega, a, b, c",33,2,35,10,6,13,4,6,14,True,"los 4 de P1 + omega, a, b, c. +1 parámetro (k) si el umbral se ajusta con datos en vez de fijarlo en 2"

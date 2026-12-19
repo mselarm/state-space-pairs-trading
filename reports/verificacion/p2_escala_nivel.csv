@@ -1,0 +1,3 @@
+phi,omega,a,b,pct_exceed_formula,pct_exceed_recursion,mean_s2_formula,mean_s2_recursion,pct_expected,n_paths,n_days_used
+0.97,0.05,0.08,0.9,4.1819,4.0911,0.972616,0.955313,4.55003,4000,1200
+0.97,0.15,0.15,0.8,4.77167,3.8046,1.01669,0.928636,4.55003,4000,1200
